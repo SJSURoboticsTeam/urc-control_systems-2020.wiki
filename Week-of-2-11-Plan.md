@@ -39,21 +39,12 @@ class BrushlessMotor
     kForward  = 0,
     kBackward = 1
   };
-  virtual void Initialize() const                              = 0;
-  virtual void Start() const                                   = 0;
-  virtual void Stop() const                                    = 0;
-  virtual void SetSpeedAndDirection(units::frequency::hertz_t frequency_hz,
-                                    Direction direction) const = 0;
 
-  void SetForwardSpeed(units::frequency::hertz_t frequency_hz) const
-  {
-    SetSpeedAndDirection(frequency_hz, Direction::kForward);
-  }
-
-  void SetBackwardSpeed(units::frequency::hertz_t frequency_hz) const
-  {
-    SetSpeedAndDirection(frequency_hz, Direction::kBackward);
-  }
+  virtual void Initialize() const = 0;
+  virtual void Start() const      = 0;
+  virtual void Stop() const       = 0;
+  virtual void SetDirection(Direction direction) const = 0;
+  void SetSpeed(float dutyCycle) const {};
 };
 ```
 The above snippet is an interface. Implement this in a class titled the part number.
