@@ -7,19 +7,26 @@ We need two main things:
 
 For steering, lets write a class that reads from the magnetic encoder. We can start with an `Initialize`, `getAngle` and `setZero` function
 ```cpp
-import "utility/log.hpp"
+#pragma once
+
+#include <cstdint>
+#include "utility/log.hpp"
 
 class MagneticEncoder {
- public:
-  explicit constexpr MagneticEncoder() {
-    LOG_INFO("You initialized me!");
+public:
+  explicit constexpr MagneticEncoder()
+  {
     current_angle = 0;
   }
-  void getAngle() const {
-    // use i2c to read from the magnetic encoder later
+  int16_t getAngle() const 
+  {
     return current_angle;
   }
- private:
+  void setZero() const
+  {
+    current_angle = 0;
+  }
+private:
   int16_t current_angle;
 };
 ```
