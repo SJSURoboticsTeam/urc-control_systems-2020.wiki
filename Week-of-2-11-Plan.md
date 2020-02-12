@@ -44,7 +44,7 @@ class BrushlessMotor
   virtual void Start() const      = 0;
   virtual void Stop() const       = 0;
   virtual void SetDirection(Direction direction) const = 0;
-  void SetSpeed(float dutyCycle) const {};
+  virtual void SetSpeed(float dutyCycle) const {};
 };
 ```
 The above snippet is an interface. Implement this in a class titled the part number.
