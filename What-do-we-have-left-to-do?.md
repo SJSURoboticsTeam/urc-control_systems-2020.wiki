@@ -21,7 +21,8 @@ Ask Colin or another alumni to help with this. We need to figure out:
 1. Slowing the speed down on the inner wheel of the turn
 
 > Khalil said something about turning the wheels like they are on their own concentric circles? See below.
-![turning](https://etc.usf.edu/clipart/42600/42654/concircles_42654_lg.gif)
+
+<img src="https://etc.usf.edu/clipart/42600/42654/concircles_42654_lg.gif" width="250" height="250" />
 
 ## Parse JSON
 We already can extract the JSON from a server's response. The problem is trying to extract values from the JSON as if it were an object.
