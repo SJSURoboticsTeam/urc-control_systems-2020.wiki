@@ -47,4 +47,4 @@ On Khalil's [`esp8266-soft-ap` branch](https://github.com/SJSURoboticsTeam/Contr
 Post any questions in Slack!!!
 
 ## Write Skeleton of Control Loop for Arm
-The FreeRTOS tasks for Arm can be found [here](https://github.com/SJSURoboticsTeam/ControlSystems2020/blob/robotics-time/library/L3_Application/Robotics/Arm/RTOSTasks.hpp). A skeleton involves initializing `ArmController` and calling on the various functions it has. If you want to take this on we can discuss in Slack.
+The FreeRTOS tasks for Arm can be found [here](https://github.com/SJSURoboticsTeam/ControlSystems2020/blob/robotics-time/library/L3_Application/Robotics/Arm/RTOSTasks.hpp). For now, write three tasks similar to `Drive/RTOSTasks.cpp`. The three tasks are `vShoulderTask`, `vRotundaTask`, and`vWristTask`.
